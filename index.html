@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/burger.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="stylesheet" href="css/Theme.css" />
+    <link rel="icon" type="image/png" href="img/fav.png" />
+    <title>Emergency Site</title>
+  </head>
+  <body id="frontpage">
+    <header>
+      <link
+        rel="icon"
+        type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22256%22 height=%22256%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23ffb000%22></rect><text x=%2250%%22 y=%2250%%22 dominant-baseline=%22central%22 text-anchor=%22middle%22 font-size=%2290%22>🧟</text></svg>"
+      />
+
+      <nav>
+        <div id="logotype-wrapper" class="logo">
+          <a href="index.html"> MODE INVASION </a>
+        </div>
+        <ul class="menu">
+          <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+          <li><a class="menuItem" href="register.html">Indberet</a></li>
+        </ul>
+        <button id="toggle-theme" type="button" aria-label="Skift mellem lyst og mørkt tema">🌓</button>
+        <button class="burger">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </nav>
+    </header>
+
+    <section id="main-disclamer">
+      <div id="main-disclamer-content">
+        <img src="img/warning.svg" alt="Advarsels ikon" />
+        <div>
+          <h1>MODE-ZOMBIE INVASION</h1>
+          <p class="sub">Følg de seneste zombienyheder fra catwalken, kantinen og Joakims pengetank.</p>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section id="daily">
+        <article class="daily_card">
+          <img src="img/Donald duck zombie copy.svg" alt="teaser_img" />
+          <div class="daily_text">
+            <h2>NÆRKONTAKT</h2>
+            <p>Læs hvordan du håndterer nærkontakt med modebevidste zombier uden at ødelægge outfittet.</p>
+            <a class="cta_btn" href="instruction.html"> Læs mere </a>
+          </div>
+        </article>
+
+        <article class="daily_card">
+          <img src="img/HARDUSET.png" alt="teaser_img" />
+          <div class="daily_text">
+            <h2>HAR DU SET EN MODE-ZOMBIE?</h2>
+            <p>Indberet observationer af zombier i designer­tøj – hjælp os med at kortlægge smitten.</p>
+            <a class="cta_btn" href="register.html"> Indberet </a>
+          </div>
+        </article>
+      </section>
+
+      <section id="breaking">
+        <article class="news_card">
+          <h3>GLITTER-PANIK! ZOMBIER VÆLTER DOLLYS MODESHOW</h3>
+          <p>Dolly Ducks nye kollektion “Afterlife Chic” tiltrækker både fans og udøde front row-gæster...</p>
+          <img src="img/Glitter.png" alt="Glitter" />
+          <button class="cta_btn" popovertarget="popup-news-1" type="button">Læs mere</button>
+        </article>
+
+        <article class="news_card">
+          <h3>Joakim / mode-bunker</h3>
+          <p>Under pengetanken har Joakim åbnet verdens første mode-bunker...</p>
+          <img src="img/JVA.png" alt="Joakim" />
+          <!-- TRIGGER TIL POPUP NYHED 2 -->
+          <button class="cta_btn" popovertarget="popup-news-2" type="button">Læs mere</button>
+        </article>
+
+        <article class="news_card">
+          <h3>Anders / modeshow</h3>
+          <p>Anders And debuterer som catwalk-model foran en zombie-besat front row...</p>
+          <img src="img/AA.png" alt="AA" />
+          <!-- TRIGGER TIL POPUP NYHED 3 -->
+          <button class="cta_btn" popovertarget="popup-news-3" type="button">Læs mere</button>
+        </article>
+      </section>
+
+      <!-- POPUPS: TEASERS (KEA-KORT-STIL) -->
+      <article id="popup-teaser-1" popover class="popup-card">
+        <button popovertarget="popup-teaser-1" popovertargetaction="hide" class="popup-close" type="button">×</button>
+
+        <header class="popup-card__header">
+          <h2>Nærkontakt med mode-zombier</h2>
+        </header>
+
+        <div class="popup-card__body">
+          <p>
+            Det var ikke bare en sløv studerende. Men en ægte mode-zombie, der kom sulten – og velklædt – ned i kantinen. Zombien blev først opdaget, da den gentagne gange bed sig fast i rektors hals. Først var rektor smigret over opmærksomheden, men
+            da zombien helt klart ikke forstod begrebet “consent”, blev der trykket på den røde alarm.
+          </p>
+
+          <img src="img/teaser-naerkontakt.png" alt="Illustration af zombie i kantinen" />
+
+          <p>For at overleve nærkontakt anbefales det altid at:</p>
+          <ul>
+            <li>holde sikkerhedsafstand på mindst én catwalk-længde,</li>
+            <li>aflede zombien med hård modekritik,</li>
+            <li>og aldrig bære tøj i samme farve som dens yndlingsdesigner.</li>
+          </ul>
+
+          <p>Hvis du har været i nærkontakt, bedes du straks indberette det – helst før zombien bider i dit outfit.</p>
+        </div>
+
+        <footer class="popup-card__footer">
+          <button type="button" class="btn-secondary" popovertarget="popup-teaser-1" popovertargetaction="hide">Luk</button>
+          <a class="btn-primary" href="instruction.html"> Gå til side </a>
+        </footer>
+      </article>
+
+      <article id="popup-news-1" popover class="popup-card">
+        <button popovertarget="popup-news-1" popovertargetaction="hide" class="popup-close" type="button">×</button>
+
+        <header class="popup-card__header">
+          <h2>GLITTER-PANIK! ZOMBIER VÆLTER DOLLYS MODESHOW</h2>
+        </header>
+
+        <div class="popup-card__body">
+          <p>
+            Det skulle have været årets mest glamorøse aften i Andeby: præsentationen af Dolly Ducks nye kollektion
+            <em>“Afterlife Chic”</em>. Men allerede før første model ramte catwalken, dukkede de første zombier op – naturligvis iført kopiversioner af Dollys tidligere designs.
+          </p>
+
+          <img src="img/Glitter.png" alt="Zombier vælter modeshow med glitter" />
+
+          <p>Zombierne besatte front row, stjal goodiebags og begyndte at gnave i de pyntede stiletter. En enkelt zombie snublede på catwalken, rejste sig og fik spontan – men meget langsom – stående applaus fra de andre udøde gæster.</p>
+
+          <p>Showet blev først afbrudt, da en zombie fik fat i konfetti-kanonen og skød glitter ud over hele salen. Situationen beskrives nu af myndighederne som “højrisiko for både smitte og pailletter”.</p>
+        </div>
+
+        <footer class="popup-card__footer">
+          <button type="button" class="btn-secondary nav-btn" data-prev="popup-news-3">← Forrige</button>
+          <button type="button" class="btn-primary nav-btn" data-next="popup-news-2">Næste →</button>
+        </footer>
+      </article>
+
+      <!-- NYHED 2: Joakim / Mode-bunker -->
+      <article id="popup-news-2" popover class="popup-card">
+        <button popovertarget="popup-news-2" popovertargetaction="hide" class="popup-close" type="button">×</button>
+
+        <header class="popup-card__header">
+          <h2>Joakim åbner “Mode-bunkeren”</h2>
+        </header>
+
+        <div class="popup-card__body">
+          <p>Joakim von And har fundet løsningen på at overleve – <em>med stil</em>. I sin nye “Mode-bunker” under pengetanken lover han både sikkerhed og skræddersyede habitter i panikfarver.</p>
+
+          <img src="img/JVA.png" alt="Joakim foran sin mode-bunker under pengetanken" />
+
+          <h3>“Jeg investerer kun i haute couture – og håndgranater!”</h3>
+          <p>Mens zombierne vælter rundt i gaderne, har Joakim omdannet kælderen til et eksklusivt safe space med brandsikre smokings, selvlysende overlevelsesveste og limited edition-panikhabitter.</p>
+
+          <h3>Rip, Rap og Rup driver PR-kampagnen</h3>
+          <p>Nevøerne står for pressebilleder, slogans og SoMe. De forsøger desperat at holde zombierne ude – men må indrømme, at “zombie chic” trender voldsomt på AndeTok.</p>
+
+          <h3>Zombierne stormer prøverummet</h3>
+          <p>En flok udøde ænder er allerede brudt ind i prøverummet. En zombie blev set foran spejlet, hvor den sagde: “Jeg ser forbløffende død ud i det her stof!” Joakim er frustreret – men indrømmer, at efterspørgslen aldrig har været højere.</p>
+        </div>
+
+        <footer class="popup-card__footer">
+          <button type="button" class="btn-secondary nav-btn" data-prev="popup-news-1">← Forrige</button>
+          <button type="button" class="btn-primary nav-btn" data-next="popup-news-3">Næste →</button>
+        </footer>
+      </article>
+
+      <!-- NYHED 3: Anders / modeshow -->
+      <article id="popup-news-3" popover class="popup-card">
+        <button popovertarget="popup-news-3" popovertargetaction="hide" class="popup-close" type="button">×</button>
+
+        <header class="popup-card__header">
+          <h2>Anders / modeshow for de levende døde</h2>
+        </header>
+
+        <div class="popup-card__body">
+          <p>Det startede som en helt normal katastrofe: Anders And var last-minute stand-in på catwalken, efter at halvdelen af modellerne var blevet ædt af mode-zombier.</p>
+
+          <img src="img/AA.png" alt="Anders som model foran zombier" />
+
+          <p>Allerede ved første skridt vaklede Anders i de alt for høje støvler. Zombierne elskede det. Hver gang han snublede, brød de ud i endnu en langsom, ujævn klapsalve, som om de overværede et kunstprojekt.</p>
+
+          <p>Efter showet blev Anders udråbt til “ugens stil-ikon” blandt zombierne, primært fordi han lignede én af dem efter flere stress-svedeture, mascara-løb og konfetti i håret.</p>
+        </div>
+
+        <footer class="popup-card__footer">
+          <button type="button" class="btn-secondary nav-btn" data-prev="popup-news-2">← Forrige</button>
+          <button type="button" class="btn-primary nav-btn" data-next="popup-news-1">Næste →</button>
+        </footer>
+      </article>
+    </main>
+
+    <footer>
+      <nav class="some">
+        <ul>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+        </ul>
+      </nav>
+      <nav class="another">
+        <ul>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+        </ul>
+      </nav>
+      <nav class="yetanother">
+        <ul>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script src="js/burger.js"></script>
+
+    <!-- Popup navigation JS (forrige / næste) -->
+    <script src="js/theme.js"></script>
+
+    <script>
+      const navButtons = document.querySelectorAll(".nav-btn");
+
+      navButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const currentPopup = btn.closest("[popover]");
+
+          if (btn.dataset.next) {
+            const nextPopup = document.getElementById(btn.dataset.next);
+            if (nextPopup) {
+              currentPopup.hidePopover();
+              nextPopup.showPopover();
+            }
+          }
+
+          if (btn.dataset.prev) {
+            const prevPopup = document.getElementById(btn.dataset.prev);
+            if (prevPopup) {
+              currentPopup.hidePopover();
+              prevPopup.showPopover();
+            }
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,165 @@
+html {
+  color-scheme: light;
+
+  --color-page-bg: light-dark(#fceb94, #494949);
+  --color-header-bg: light-dark(#d9e3ff, #494949);
+  --color-hero-bg: light-dark(#ff4b00, #ff4b00);
+  --color-hero-text: light-dark(#ffffff, #ffffff);
+
+  --color-card-bg: light-dark(#fcfffc, #272727);
+  --color-card-heading-bg: light-dark(#000000, #fffae2);
+  --color-card-border: light-dark(#272727, #7a5748);
+
+  --color-text: light-dark(#272727, #fffae2);
+  --color-heading: light-dark(#fffae2, #222222);
+  --color-subtext: light-dark(#4b4b4b, #d9e3ff);
+
+  --color-cta-bg: light-dark(#ff4b00, #ff4b00);
+  --color-cta-text: light-dark(#ffffff, #ffffff);
+
+  --color-info-bg: light-dark(#fffae2, #22ff00);
+  --color-info-text: light-dark(#222222, #fffae2);
+
+  --color-footer-bg: light-dark(#fffae2, #272727);
+  --color-footer-border: light-dark(#d8c472, #707070);
+
+  --color-bg: light-dark (#fceb94, #000000);
+  --bg: light-dark (#f80909, #272727);
+
+  background-color: var(--color-page-bg);
+  color: var(--color-text);
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--color-page-bg);
+  color: var(--color-text);
+}
+
+header nav {
+  background-color: var(--color-header-bg);
+}
+
+header nav a {
+  color: var(--color-heading);
+}
+
+#main-disclamer {
+  background-color: var(--color-hero-bg);
+  color: var(--color-hero-text);
+}
+
+#main-disclamer h1 {
+  color: var(--color-hero-text);
+}
+
+#main-disclamer .sub {
+  color: var(--color-hero-text);
+}
+
+.daily_card,
+.news_card {
+  background-color: var(--color-card-bg);
+  color: var(--color-text);
+  border: 1px solid var(--color-card-border);
+}
+
+.daily_card h2,
+.news_card h3:first-child {
+  background-color: var(--color-card-heading-bg);
+  color: var(--color-heading);
+}
+
+.daily_card p,
+.news_card p {
+  color: var(--color-text);
+}
+
+.cta_btn,
+.btn-primary {
+  background-color: var(--color-cta-bg);
+  color: var(--color-cta-text);
+  border-radius: 999px;
+  border: none;
+}
+
+.btn-secondary {
+  background-color: #d9e3ff;
+  color: #272727;
+  border-radius: 999px;
+  border: none;
+}
+
+html.dark .btn-secondary {
+  background-color: #707070;
+  color: #fffae2;
+}
+
+.info-box {
+  background-color: var(--color-info-bg);
+  color: var(--color-info-text);
+  border-radius: 16px;
+  padding: 1rem 1.25rem;
+}
+
+.popup-card {
+  background-color: var(--color-card-bg);
+  color: var(--color-text);
+  border: 1px solid var(--color-card-border);
+  border-radius: 24px;
+  max-width: 700px;
+  width: min(90vw, 700px);
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+[popover] {
+  opacity: 0;
+  scale: 1.05;
+  transition: 300ms;
+  transition-behavior: allow-discrete;
+}
+[popover]:popover-open {
+  opacity: 1;
+  scale: 1;
+}
+
+.popup-card__header {
+  background-color: var(--color-card-heading-bg);
+  color: var(--color-heading);
+  padding: 1rem 1.5rem;
+}
+
+.popup-card__body {
+  padding: 1.25rem 1.5rem 1rem;
+}
+
+.popup-card__footer {
+  padding: 0.75rem 1.5rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--color-footer-bg);
+  border-top: 1px solid var(--color-footer-border);
+}
+
+#toggle-theme {
+  background: transparent;
+  border-radius: 999px;
+  padding: 0.3rem 0.7rem;
+  margin-left: 0.5rem;
+  cursor: pointer;
+  border: 1px solid var(--color-card-border);
+  color: var(--color-heading);
+}
+
+footer {
+  background-color: var(--color-footer-bg);
+  border-top: 1px solid var(--color-footer-border);
+  color: var(--color-subtext);
+}

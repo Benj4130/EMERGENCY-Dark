@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emergency Site</title>
+
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/burger.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="stylesheet" href="css/forms.css" />
+    <link rel="stylesheet" href="css/Theme.css" />
+    <link rel="icon" type="image/png" href="img/fav.png" />
+  </head>
+
+  <body id="register">
+    <header>
+      <nav>
+        <div id="logotype-wrapper" class="logo">
+          <a href="index.html">MODE INVASION</a>
+        </div>
+        <ul class="menu">
+          <li><a href="instruction.html">Nærkontakt</a></li>
+          <li><a href="register.html" aria-current="page">Indberet</a></li>
+        </ul>
+        <button id="toggle-theme" type="button" aria-label="Skift mellem lyst og mørkt tema">🌓</button>
+        <button class="burger" aria-label="Åbn menu"><span class="line"></span><span class="line"></span><span class="line"></span></button>
+      </nav>
+    </header>
+
+    <main>
+      <h1>INDBERET</h1>
+
+      <section class="form-wrap">
+        <h1 class="form-title">Formular</h1>
+
+        <div class="form-grid">
+          <form id="incidentForm">
+            <div class="field">
+              <label for="firstName">Fornavn <span>*</span></label>
+              <input id="firstName" name="firstName" type="text" required placeholder="Dit fornavn" />
+            </div>
+
+            <div class="field">
+              <label for="lastName">Efternavn <span>*</span></label>
+              <input id="lastName" name="lastName" type="text" required placeholder="Dit efternavn" />
+            </div>
+
+            <div class="field">
+              <label for="email">E-mail <span>*</span></label>
+              <input id="email" name="email" type="email" required placeholder="din@mail.dk" />
+            </div>
+
+            <div class="field">
+              <label for="phone">Telefon</label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="+45 12 34 56 78" />
+            </div>
+
+            <div class="field">
+              <label for="date">Dato <span>*</span></label>
+              <input id="date" name="date" type="date" required />
+            </div>
+
+            <div class="field">
+              <label for="location">Lokation</label>
+              <input id="location" name="location" type="text" placeholder="Fx: Nørrebro" />
+            </div>
+
+            <div class="field">
+              <label for="type">Type af hændelse <span>*</span></label>
+              <select id="type" name="type" required>
+                <option value="" disabled selected>Vælg type</option>
+                <option value="Zombie har ingen mode">Zombie har ingen mode</option>
+                <option value="Zombie går forkert klædt">Zombie går forkert klædt</option>
+                <option value="Nødsituation">Nødsituation</option>
+              </select>
+            </div>
+
+            <div class="field field--textarea">
+              <label for="message">Fortæl kort hvad der skete…</label>
+              <textarea id="message" name="message" rows="6" placeholder="Skriv her"></textarea>
+            </div>
+
+            <div class="field field--check">
+              <label class="check">
+                <input id="terms" name="terms" type="checkbox" required />
+                <span>Jeg accepterer vilkår <b>*</b></span>
+              </label>
+            </div>
+
+            <div class="actions">
+              <button type="button" class="btn btn--secondary" id="saveDraft">GEM</button>
+              <button type="submit" class="btn btn--primary">INDSEND →</button>
+            </div>
+
+            <p class="form-note" id="formNote" aria-live="polite"></p>
+          </form>
+
+          <aside class="form-summary" aria-live="polite">
+            <h2>Opsamling (output)</h2>
+            <div class="summary-card">
+              <dl>
+                <div>
+                  <dt>First name:</dt>
+                  <dd id="s-firstName">—</dd>
+                </div>
+                <div>
+                  <dt>Last name:</dt>
+                  <dd id="s-lastName">—</dd>
+                </div>
+                <div>
+                  <dt>Email:</dt>
+                  <dd id="s-email">—</dd>
+                </div>
+                <div>
+                  <dt>Telefon:</dt>
+                  <dd id="s-phone">—</dd>
+                </div>
+                <div>
+                  <dt>Dato:</dt>
+                  <dd id="s-date">—</dd>
+                </div>
+                <div>
+                  <dt>Lokation:</dt>
+                  <dd id="s-location">—</dd>
+                </div>
+                <div>
+                  <dt>Type:</dt>
+                  <dd id="s-type">—</dd>
+                </div>
+                <div>
+                  <dt>Beskrivelse:</dt>
+                  <dd id="s-message">—</dd>
+                </div>
+                <div>
+                  <dt>Terms accepted:</dt>
+                  <dd id="s-terms">Nej</dd>
+                </div>
+              </dl>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/burger.js"></script>
+    <script src="js/register.js"></script>
+    <script src="js/theme.js"></script>
+
+    <script>
+      const navButtons = document.querySelectorAll(".nav-btn");
+
+      navButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const currentPopup = btn.closest("[popover]");
+
+          if (btn.dataset.next) {
+            const nextPopup = document.getElementById(btn.dataset.next);
+            if (nextPopup) {
+              currentPopup.hidePopover();
+              nextPopup.showPopover();
+            }
+          }
+
+          if (btn.dataset.prev) {
+            const prevPopup = document.getElementById(btn.dataset.prev);
+            if (prevPopup) {
+              currentPopup.hidePopover();
+              prevPopup.showPopover();
+            }
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

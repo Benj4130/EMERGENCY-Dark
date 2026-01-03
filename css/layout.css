@@ -1,0 +1,182 @@
+body {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  height: 100vh;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+main {
+  display: grid;
+  row-gap: 1rem;
+}
+main > *:not(:first-child) {
+  margin: 0 rem;
+}
+main {
+  grid-template-rows: min-content min-content 1fr min-content;
+}
+#instruction main {
+  grid-template-rows: min-content min-content min-content 1fr min-content;
+}
+footer {
+  display: grid;
+  gap: 10px;
+}
+header nav,
+footer nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav > * {
+  flex: 1;
+}
+nav ul {
+  display: flex;
+  justify-content: flex-end;
+}
+header ul {
+  height: 100%;
+  width: clamp(175px, 50%, 300px);
+}
+footer ul {
+  flex-direction: column;
+  padding-left: 1rem;
+}
+
+#daily,
+#breaking {
+  display: grid;
+}
+#daily {
+  grid-template-rows: repeat(2, minmax(200px, min-content));
+  gap: 1rem;
+}
+#breaking {
+  grid-template-rows: repeat(auto-fit, minmax(50px, min-content));
+  gap: 0;
+}
+
+@media (width > 600px) {
+  #frontpage > main {
+    grid-template-columns: 6fr 3fr;
+    grid-template-rows: auto 1fr auto;
+  }
+  #instruction > main,
+  #register > main {
+    grid-template-columns: 5fr 3fr;
+    grid-template-rows: auto auto 1fr auto;
+  }
+
+  .qr {
+    order: 1;
+  }
+
+  h1 {
+    grid-column: 1 / -1;
+  }
+  footer {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+#instruction main .two-col {
+  grid-column: 1 / -1;
+
+  width: 100%;
+  max-width: none;
+  margin: 2rem 0;
+  padding: 0;
+
+  display: grid;
+  grid-template-columns: 5fr 3fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.two-col__left {
+  margin: 0;
+}
+.two-col__left img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.two-col__right {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+@media (max-width: 900px) {
+  #instruction main .two-col {
+    grid-template-columns: 1fr;
+  }
+}
+.two-col__right {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  color: #0f172a;
+  line-height: 1.6;
+  max-width: 420px;
+  padding-bottom: 1.5rem;
+}
+
+.two-col__right::before {
+  content: "HATTEN !!!";
+  display: block;
+  background: #111;
+  color: #fff;
+  font-weight: 800;
+  text-align: center;
+  padding: 0.9rem 1rem;
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  margin-bottom: 1rem;
+}
+
+.two-col__right p,
+h2 {
+  margin: 0 1.5rem;
+  font-size: 1rem;
+}
+
+.two-col__right b,
+.two-col__right strong {
+  font-weight: 700;
+}
+
+.info-box {
+  margin: 1rem 1.5rem 0;
+  border-radius: 6px;
+  padding: 0.8rem 1rem;
+  font-size: 0.95rem;
+}
+
+.info-box h3 {
+  margin: 0 0 0.3rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.info-box--yellow {
+  background: #fff1b8;
+}
+
+.info-box--green {
+  background: #d8f7d1;
+}
+
+@media (max-width: 900px) {
+  .two-col__right {
+    max-width: none;
+    margin: 0 1rem;
+  }
+}
